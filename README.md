@@ -17,11 +17,11 @@
 
 <div align="center">
 
-### 🎮 **Desarrollador Web Full Stack Junior**
+### 🎮 **Desarrollador Web Full Stack**
 
 #### 🌟 Especializado en MEAN Stack
 
-#### 🌟 Actualmente aprendiendo sobre arquitectura de software y automatizaciones
+#### 🌟 Actualmente aprendiendo sobre arquitectura de software, ciberseguridad  y automatizaciones
 
 [![](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://www.quetsana.me/byroncl)
 [![](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byron-gregorio-calder%C3%B3n-l%C3%B3pez-488b14230/)
